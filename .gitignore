@@ -1,0 +1,47 @@
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Configuración de VS Code
+.vscode/
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+
+# Logs y archivos temporales
+*.log
+*.tmp
+
+# Respaldos de bases de datos
+*.sql
+*.dump
+*.backup
+!sql/schema.sql
+
+# Archivos temporales de Excel
+~$*.xlsx
+
+
+# Respaldos y copias de seguridad
+backup_antes_de_correciones/
+
+# Archivos de datos: revisión pendiente antes de publicarlos
+
+# Script auxiliar no incluido en la entrega
+src/08_resumen_csv.py

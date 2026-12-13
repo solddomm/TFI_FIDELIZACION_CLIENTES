@@ -1,0 +1,10 @@
+{
+    "modelo": "Regresión Logística",
+    "umbral": 0.2,
+    "conjunto_evaluacion": "Test",
+    "cantidad_alumnos": 750,
+    "accuracy": 0.6426666666666667,
+    "precision": 0.44208037825059104,
+    "recall": 0.8538812785388128,
+    "f1_score": 0.5825545171339563
+}

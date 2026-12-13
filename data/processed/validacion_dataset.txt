@@ -1,0 +1,47 @@
+INFORME DE VALIDACIÓN DEL DATASET
+========================================
+
+Cantidad de alumnos: 5000
+Cantidad de columnas: 10
+
+DISTRIBUCIÓN DE LA VARIABLE OBJETIVO
+----------------------------------------
+abandona
+0    3541
+1    1459
+Name: count, dtype: int64
+
+PORCENTAJE DE ABANDONO Y PERMANENCIA
+----------------------------------------
+abandona
+0    70.82
+1    29.18
+Name: proportion, dtype: float64
+
+VALORES NULOS POR COLUMNA
+----------------------------------------
+id_alumno                   0
+nombre_alumno               0
+dias_inactividad            0
+asistencias_60_dias         0
+variacion_asistencia        5
+inasistencias_60_dias    1938
+demora_pago_dias            0
+tipo_disciplina             0
+antiguedad_meses            0
+abandona                    0
+dtype: int64
+
+TIPOS DE DATOS
+----------------------------------------
+id_alumno                  int64
+nombre_alumno                str
+dias_inactividad         float64
+asistencias_60_dias        int64
+variacion_asistencia     Float64
+inasistencias_60_dias    float64
+demora_pago_dias         float64
+tipo_disciplina              str
+antiguedad_meses           int64
+abandona                   int64
+dtype: object
